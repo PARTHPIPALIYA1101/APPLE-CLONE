@@ -1,0 +1,452 @@
+*{
+    padding: 0;
+    margin: 0;
+}
+
+body{
+    padding: 0;
+    padding-top: 40px;
+    margin: 0;
+    display: flex;
+    flex-direction: column;
+    gap:15px;
+}
+
+#h-main{
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 44px;
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    background-color: #FBFBFD;
+    z-index: 1000;
+}
+
+#nav-list{
+    list-style: none;
+    display: flex;
+    gap: 45px;
+    align-items: center;
+}
+
+#h-icon img{
+    height: 30px;
+}
+
+#h-para{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 36px;
+    background: white;
+}
+
+#hero-1{
+    position: relative;
+    height: 700px;
+    cursor: pointer;
+}
+
+#hero-1-background{
+    background-image: url("https://www.apple.com/v/home/cm/images/heroes/mothers-day-2026/hero_md26__frsax7b4q8i2_large.jpg");
+    background-position: center;
+    background-size: cover;
+    background-repeat: no-repeat;
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    z-index: 1;
+}
+
+#h1-text{
+    position: absolute;
+    z-index: 2;
+    display: flex;
+    width: 100%;
+    height: 100%;
+    flex-direction: column;
+    align-items: center;
+    top: 45px;
+    gap: 10px;
+}
+
+#h1-t1{
+    font-size: 30px;
+}
+
+#h1-t2{
+    font-size: 32px;
+}
+
+#h1-btn{
+    width: 100px;
+    height: 45px;
+    border-radius: 30%;
+}
+
+#h1-btn1{
+    width: 100px;
+    height: 45px;
+    background-color: #0077ED;
+    font-size: 18px;
+    border-radius: 999px;
+    border: none;
+    color: white;
+}
+
+#h1-btn1:hover{
+    background-color: #1182f3;
+}
+
+#hero-2{
+    position: relative;
+    height: 700px;
+    cursor: pointer;
+}
+
+#hero-2-background{
+    background-image: url("https://www.apple.com/v/home/cm/images/heroes/iphone-family/hero_iphone_family__fuz5j2v5xx6y_large.jpg");
+    background-position: center;
+    background-size: cover;
+    background-repeat: no-repeat;
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    z-index: 1;
+}
+
+#h2-text{
+    position: absolute;
+    z-index: 2;
+    display: flex;
+    width: 100%;
+    height: 100%;
+    flex-direction: column;
+    align-items: center;
+    top: 45px;
+    gap: 20px;
+}
+
+#h2-t1{
+    font-size: 30px;
+}
+
+#h2-t2{
+    font-size: 32px;
+}
+
+#h2-btn{
+    width: auto;
+    height: auto;
+    border-radius: 30%;
+    display: flex;
+    gap: 20px;
+}
+
+#h2-btn1{
+    width: 120px;
+    height: 45px;
+    background-color: #0077ED;
+    font-size: 16px;
+    border-radius: 999px;
+    border: none;
+    color: white;
+}
+
+#h2-btn1:hover{
+    background-color: #1182f3;
+}
+
+#h2-btn2{
+    width: 120px;
+    height: 45px;
+    background-color: white;
+    font-size: 16px;
+    border-radius: 999px;
+    border-color: #0077ED;
+    color: #0077ED;
+}
+
+#h2-btn2:hover{
+    background-color: #0077ED;
+    border: none;
+    color: white;
+}
+
+#hero-3{
+    position: relative;
+    height: 700px;
+    cursor: pointer;
+}
+
+#hero-3-background{
+    background-image: url("https://www.apple.com/in/home/images/heroes/apple-watch-series-11/hero_apple_watch_series_11__bdz1mml4dx6q_large.jpg");
+    background-position: center;
+    background-size: cover;
+    background-repeat: no-repeat;
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    z-index: 1;
+}
+
+#h3-text{
+    position: absolute;
+    z-index: 2;
+    display: flex;
+    width: 100%;
+    height: 100%;
+    flex-direction: column;
+    align-items: center;
+    top: 45px;
+    gap: 20px;
+}
+
+#h3-t1{
+    display: flex;
+    gap: 20px;
+    font-size: 60px;
+}
+#h3-t1 p{
+    font-size: 60px;
+    font-weight: 900;
+}
+#h3-t2{
+    font-size: 32px;
+}
+
+#h3-btn{
+    width: auto;
+    height: auto;
+    border-radius: 30%;
+    display: flex;
+    gap: 20px;
+}
+
+#h3-btn1{
+    width: 120px;
+    height: 45px;
+    background-color: #0077ED;
+    font-size: 16px;
+    border-radius: 999px;
+    border: none;
+    color: white;
+}
+
+#h3-btn1:hover{
+    background-color: #1182f3;
+}
+
+#h3-btn2{
+    width: 90px;
+    height: 45px;
+    background-color: white;
+    font-size: 16px;
+    border-radius: 999px;
+    border-color: #0077ED;
+    color: #0077ED;
+}
+
+#h3-btn2:hover{
+    background-color: #0077ED;
+    border: none;
+    color: white;
+}
+
+#box-main{
+    display: grid;
+    grid-template-areas: "b1 b2"
+    "b3 b4"
+    "b5 b6";
+    gap: 15px;
+}
+
+#hero-4{
+    padding-left: 15px;
+    padding-right: 15px;
+}
+
+.box{
+    height: 570px;
+    width: 930px;
+    background-color: blue;
+}
+
+#box1{
+    grid-area: b1;
+    background-image: url("https://www.apple.com/v/home/cm/images/promos/apple-watch-pride/promo_apple_watch_pride__9efimjc2tteu_large.jpg");
+    background-repeat: no-repeat;
+    background-position: center;
+}
+#box2{
+    grid-area: b2;
+    background-image: url("https://www.apple.com/v/home/cm/images/promos/macbook-neo/promo_macbook_neo__ghopmquousii_large.jpg");
+    background-repeat: no-repeat;
+    background-position: center;
+}
+#box3{
+    grid-area: b3;
+    background-image: url("https://www.apple.com/v/home/cm/images/promos/apple-business/promo_apple_business__fi88n3dz0emq_large.jpg");
+    background-repeat: no-repeat;
+    background-position: center;
+}
+#box4{
+    grid-area: b4;
+    background-image: url("https://www.apple.com/v/home/cm/images/promos/ipad-air-m4/promo_ipad_air_m4__f9ie3h3pzr6m_large.jpg");
+    background-repeat: no-repeat;
+    background-position: center;
+}
+#box5{
+    grid-area: b5;
+    background-image: url("https://www.apple.com/v/home/cm/images/promos/airpods-pro-3/promo_airpodspro_3__f6xmza7bglei_large.jpg");
+    background-repeat: no-repeat;
+    background-position: center;
+}
+#box6{
+    grid-area: b6;
+    background-image: url("https://www.apple.com/v/home/cm/images/promos/iphone-tradein/promo_iphone_tradein__bugw15ka691e_large.jpg");
+    background-repeat: no-repeat;
+    background-position: center;
+}
+
+#h4b1t{
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    align-items: center;
+    padding-top: 55px;
+}
+
+#h4b1t1-1{
+    font-size: 14px;
+}
+
+#h4b1t1-2{
+    font-size: 24px;
+}
+
+#h4b1t1-btn1{
+    width: 70px;
+    height: 35px;
+    background-color: #0077ED;
+    font-size: 14px;
+    border-radius: 999px;
+    border: none;
+    color: white;
+}
+
+#h4b1t1-btn1:hover{
+    background-color: #1182f3;
+}
+
+#h5b1t1-btn{
+    display: flex;
+    gap: 10px;
+}
+
+#h5b1t1-btn1{
+    width: 100px;
+    height: 35px;
+    background-color: #0077ED;
+    font-size: 14px;
+    border-radius: 999px;
+    border: none;
+    color: white;
+}
+
+#h5b1t1-btn1:hover{
+    background-color: #1182f3;
+}
+
+#h5b1t1-btn2{
+    width: 70px;
+    height: 35px;
+    background-color: rgba(255, 255, 255, 0);
+    font-size: 16px;
+    border-radius: 999px;
+    border-color: #0077ED;
+    color: #0077ED;
+}
+
+#h5b1t1-btn2:hover{
+    background-color: #0077ED;
+    border: none;
+    color: white;
+}
+
+#h5b3b1{
+    width: 100px;
+    height: 35px;
+    background-color: #0077ED;
+    font-size: 14px;
+    border-radius: 999px;
+    border: none;
+    color: white;
+}
+#h5b3b1:hover{
+    background-color: #1182f3;
+}
+
+.legal-text{
+    max-width:980px;
+    margin:auto;
+    padding:40px 20px;
+    color:#6e6e73;
+    font-size:12px;
+    line-height:1.45;
+    font-family:Arial,sans-serif;
+}
+
+.legal-text p{
+    margin-bottom:18px;
+}
+
+.footer{
+    max-width:1200px;
+    margin:auto;
+    padding:50px 20px;
+    border-top:1px solid #d2d2d7;
+}
+
+.footer-grid{
+    display:grid;
+    grid-template-columns:repeat(5,1fr);
+    gap:40px;
+}
+
+.footer-column h4{
+    font-size:14px;
+    margin-bottom:15px;
+}
+
+.footer-column a{
+    display:block;
+    text-decoration:none;
+    color:#6e6e73;
+    font-size:14px;
+    margin-bottom:10px;
+}
+
+.footer-column a:hover{
+    text-decoration:underline;
+}
+
+.bottom{
+    border-top:1px solid #d2d2d7;
+    margin-top:40px;
+    padding-top:20px;
+    display:flex;
+    justify-content:space-between;
+    flex-wrap:wrap;
+    color:#6e6e73;
+    font-size:13px;
+}
